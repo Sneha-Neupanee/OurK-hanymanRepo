@@ -1,0 +1,17 @@
+# Node dependencies
+node_modules
+
+# Environment variables
+.env
+
+# Uploaded files
+uploads/
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+.vscode
+.idea
